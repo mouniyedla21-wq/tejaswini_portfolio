@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Y Tejaswini | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        eceBlue: '#0f172a',
+                        eceCyan: '#06b6d4',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased">
+
+    <nav class="fixed top-0 w-full bg-slate-950/80 backdrop-blur-md z-50 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-wider text-eceCyan">YT<span class="text-white">.</span></a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="hover:text-eceCyan transition-colors">About</a>
+                <a href="#skills" class="hover:text-eceCyan transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-eceCyan transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-eceCyan transition-colors">Contact</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-xl focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-950 px-6 py-4 space-y-3 border-b border-slate-800">
+            <a href="#about" class="block hover:text-eceCyan transition-colors">About</a>
+            <a href="#skills" class="block hover:text-eceCyan transition-colors">Skills</a>
+            <a href="#projects" class="block hover:text-eceCyan transition-colors">Projects</a>
+            <a href="#contact" class="block hover:text-eceCyan transition-colors">Contact</a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex items-center justify-center pt-16 px-6 bg-gradient-to-b from-slate-950 to-slate-900">
+        <div class="max-w-4xl text-center">
+            <p class="text-eceCyan font-mono tracking-widest uppercase text-sm mb-3">Hello, My Name Is</p>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight">
+                Y Tejaswini
+            </h1>
+            <h2 class="text-2xl md:text-3xl text-slate-400 font-light mb-6">
+                ECE Final Year Student | Core Tech & Software Enthusiast
+            </h2>
+            <p class="text-slate-400 max-w-xl mx-auto mb-10 text-base md:text-lg leading-relaxed">
+                A hyperactive problem-solver blending strong **Electronics & Communication Engineering** fundamentals with robust **coding skills** and proven **management capabilities**.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#projects" class="w-full sm:w-auto bg-eceCyan hover:bg-cyan-500 text-slate-950 font-semibold px-8 py-3 rounded-lg shadow-lg shadow-cyan-500/20 transition-all transform hover:-translate-y-0.5">
+                    View My Work
+                </a>
+                <a href="#contact" class="w-full sm:w-auto border border-slate-700 hover:border-eceCyan px-8 py-3 rounded-lg font-medium transition-colors">
+                    Let's Connect
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 max-w-5xl mx-auto">
+        <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-7">
+                <div class="flex items-center space-x-4 mb-6">
+                    <h2 class="text-3xl font-bold text-white">About Me</h2>
+                    <div class="h-0.5 bg-eceCyan flex-grow max-w-xs"></div>
+                </div>
+                <p class="text-slate-300 mb-4 leading-relaxed">
+                    I am currently in my final year of pursuing a degree in **Electronics and Communication Engineering**. My academic journey has anchored me deeply in hardware concepts, embedded systems, and communication protocols, making ECE core my ultimate strength.
+                </p>
+                <p class="text-slate-300 mb-6 leading-relaxed">
+                    Beyond hardware, I thrive in software development. My high-energy, **hyperactive nature** translates into rapid learning, fast execution, and a relentless drive to solve complex logic. Known for exceptional **communication and management skills**, I bridge the gap between technical execution and team coordination seamlessly.
+                </p>
+                <div class="grid grid-cols-2 gap-4 text-sm font-mono text-slate-400">
+                    <div><i class="fa-solid fa-bolt text-eceCyan mr-2"></i> Hyperactive Learner</div>
+                    <div><i class="fa-solid fa-users text-eceCyan mr-2"></i> Agile Management</div>
+                    <div><i class="fa-solid fa-code text-eceCyan mr-2"></i> Full-Stack Coding</div>
+                    <div><i class="fa-solid fa-microchip text-eceCyan mr-2"></i> ECE Core Specialist</div>
+                </div>
+            </div>
+            <div class="md:col-span-5 grid grid-cols-2 gap-4">
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 text-center">
+                    <span class="block text-4xl font-bold text-eceCyan mb-2">4th</span>
+                    <span class="text-xs text-slate-400 uppercase tracking-wider">Year ECE Undergrad</span>
+                </div>
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 text-center">
+                    <span class="block text-4xl font-bold text-white mb-2">100%</span>
+                    <span class="text-xs text-slate-400 uppercase tracking-wider">Energy & Drive</span>
+                </div>
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50 text-center grid-colspan-2 col-span-2">
+                    <span class="block text-xl font-semibold text-white mb-1">Key Strengths</span>
+                    <p class="text-xs text-slate-400">Technical depth paired with pristine project management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-24 bg-slate-950 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex items-center space-x-4 mb-12 justify-center">
+                <div class="h-0.5 bg-eceCyan w-12"></div>
+                <h2 class="text-3xl font-bold text-white text-center">Skill Set Matrix</h2>
+                <div class="h-0.5 bg-eceCyan w-12"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-900 p-6 rounded-xl border border-slate-800 hover:border-eceCyan/50 transition-all group">
+                    <div class="w-12 h-12 bg-cyan-950/50 text-eceCyan flex items-center justify-center rounded-lg mb-4 text-xl group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">ECE Core</h3>
+                    <p class="text-slate-400 text-sm mb-4">Firm foundation in hardware architecture, signal processing, and circuitry systems.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">VLSI</span>
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Embedded Systems</span>
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">MATLAB</span>
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">IOT</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 p-6 rounded-xl border border-slate-800 hover:border-eceCyan/50 transition-all group">
+                    <div class="w-12 h-12 bg-cyan-950/50 text-eceCyan flex items-center justify-center rounded-lg mb-4 text-xl group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Software & Coding</h3>
+                    <p class="text-slate-400 text-sm mb-4">Writing clean, modular, and optimized code across modern programming environments.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Python</span>
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">C / C++</span>
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Data Structures</span>
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Web Dev</span>
+                    </div>
+                </div>
+
+                <div class="bg-slate-900 p-6 rounded-xl border border-slate-800 hover:border-eceCyan/50 transition-all group">
+                    <div class="w-12 h-12 bg-cyan-950/50 text-eceCyan flex items-center justify-center rounded-lg mb-4 text-xl group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Management & Comms</h3>
+                    <p class="text-slate-400 text-sm mb-4">Articulating complex ideas dynamically and aligning team goals efficiently under strict deadlines.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Public Speaking</span>
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Team Leadership</span>
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Agile Delivery</span>
+                        <span class="text-xs bg-slate-800 text-slate-300 px-2.5 py-1 rounded">Event Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 px-6 max-w-5xl mx-auto">
+        <div class="flex items-center space-x-4 mb-12">
+            <h2 class="text-3xl font-bold text-white">Featured Projects</h2>
+            <div class="h-0.5 bg-eceCyan flex-grow max-w-xs"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-slate-800/40 rounded-xl overflow-hidden border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-xs text-eceCyan font-mono tracking-wider uppercase">ECE Core / IoT</span>
+                        <i class="fa-solid fa-microchip text-slate-500 text-lg"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Smart Embedded Communication System</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        An integrated hardware-software architecture design optimizing real-time wireless communication telemetry data. Built using microcontroller processing modules.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[11px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400">Arduino/ESP32</span>
+                        <span class="text-[11px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400">C++</span>
+                        <span class="text-[11px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400">MQTT</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800/40 rounded-xl overflow-hidden border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between">
+                <div class="p-6">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-xs text-eceCyan font-mono tracking-wider uppercase">Software Development</span>
+                        <i class="fa-solid fa-laptop-code text-slate-500 text-lg"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Algorithmic Signal Tracker Application</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4">
+                        A desktop software utility engineered to calculate and visualize noise filters dynamically using complex Data Structures and Algorithms.
+                    </p>
+                </div>
+                <div class="px-6 pb-6 pt-2">
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="text-[11px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400">Python</span>
+                        <span class="text-[11px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400">NumPy</span>
+                        <span class="text-[11px] font-mono bg-slate-900 px-2 py-0.5 rounded text-slate-400">DSA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-950 px-6 text-center">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl font-bold text-white mb-4">Get In Touch</h2>
+            <p class="text-slate-400 mb-8">
+                I am actively seeking dynamic opportunities in both core electronics networks and software organizations where I can put my hyperactive work ethic to test.
+            </p>
+            
+            <a href="mailto:y.tejaswini@email.com" class="inline-block bg-transparent border border-eceCyan text-eceCyan hover:bg-eceCyan hover:text-slate-950 font-semibold px-8 py-3.5 rounded-lg transition-all mb-12">
+                Say Hello <i class="fa-regular fa-envelope ml-2"></i>
+            </a>
+
+            <div class="flex justify-center space-x-6 text-2xl text-slate-400">
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-github"></i></a>
+                <a href="#" class="hover:text-white transition-colors"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-8 bg-slate-950 border-t border-slate-900 text-center text-xs text-slate-600 tracking-wider">
+        © 2026 Y Tejaswini. Crafted with focus and code.
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close dropdown when a link is clicked
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
